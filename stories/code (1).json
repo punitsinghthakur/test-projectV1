@@ -1,0 +1,16 @@
+{
+  "meta": {"title": "दुकान या व्यापार में ये 5 गलतियाँ कभी मत करना"},
+  "settings": {"keywords": ["गलती", "व्यापार", "बरकत"]},
+  "bgm": {"src": "audio/bgm/tanpura_drone.mp3"},
+  "scenes": [
+    {"type": "hook", "background": "dukan", "text": ["दुकान में ये 5 गलतियाँ", "कभी मत करना!"], "highlight": "गलतियाँ", "narration": "दुकान या व्यापार में ये पाँच गलतियाँ कभी मत करना, वरना बरकत रुक जाती है।", "sfx": [{"id": "whoosh"}]},
+    {"type": "mistake_card", "background": "dukan", "number": 1, "title": "गल्ला खाली रखना", "detail": "हमेशा एक सिक्का रखें", "icon": "tijori", "narration": "पहली गलती: दुकान का गल्ला या तिजोरी कभी पूरी तरह खाली रखना।"},
+    {"type": "mistake_card", "background": "dukan", "number": 2, "title": "सुबह-शाम उधार देना", "detail": "पहले ग्राहक को खाली न लौटाएँ", "icon": "note", "narration": "दूसरी गलती: सुबह दुकान खुलते ही या शाम को किसी को उधार देना।"},
+    {"type": "mistake_card", "background": "bazaar", "number": 3, "title": "ग्राहक से क्रोध करना", "icon": "tarazu", "character": {"id": "vyapari", "mood": "angry"}, "narration": "तीसरी गलती: ग्राहक से गुस्से में बात करना या बहस करना।"},
+    {"type": "mistake_card", "background": "karyalay", "number": 4, "title": "बही खाते पर गंदगी", "icon": "bahi_khata", "narration": "चौथी गलती: बही खाते या हिसाब की जगह को गंदा रखना।"},
+    {"type": "mistake_card", "background": "dukan", "number": 5, "title": "शाम को अंधेरा रखना", "icon": "diya", "narration": "पाँचवीं गलती: शाम के समय दुकान में दीया न जलाना।"},
+    {"type": "dos_donts", "background": "dukan", "title": "व्यापार के लिए", "dos": [{"text": "शुभ लाभ लिखें", "icon": "swastik"}, {"text": "मीठी वाणी बोलें", "icon": "ghanta"}], "donts": [{"text": "ताला खुला न छोड़ें", "icon": "tala"}], "narration": "दुकान पर शुभ लाभ लिखें, मीठी वाणी बोलें, और तिजोरी पर गंदगी या ताला खुला न छोड़ें।"},
+    {"type": "moral_takeaway", "background": "puja_ghar", "lines": ["ईमानदारी और स्वच्छता में", "सच्ची बरकत है"], "narration": "याद रखिए, ईमानदारी, स्वच्छता और मीठी वाणी में ही सच्ची बरकत होती है।"},
+    {"type": "outro_cta", "background": "mandir_andar", "cta": "कमेंट में शुभ लाभ लिखें", "narration": "ऐसी ही उपयोगी बातों के लिए फ़ॉलो करें सनातन सार।"}
+  ]
+}

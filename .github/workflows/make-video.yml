@@ -48,6 +48,12 @@ jobs:
           node-version: 20
           cache: npm
 
+      # Python 3.11 पक्का करो — GitHub की नई मशीन में 3.14 है, जिस पर Parler के
+      # पैकेज (tokenizers) नहीं बनते। 3.11 पर सब तैयार wheels मिलते हैं।
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
       - name: Chrome के लिए ज़रूरी लाइब्रेरी
         run: |
           sudo apt-get update
@@ -68,9 +74,14 @@ jobs:
           key: indic-parler-tts-v1
       - name: Parler-TTS इंस्टॉल
         if: (github.event.inputs.voice || vars.VOICE_ENGINE) == 'parler'
+        # इंस्टॉल फ़ेल हो तब भी पूरा काम न रुके — वीडियो Edge आवाज़ से बन जाएगा
+        continue-on-error: true
         run: |
+          # GitHub मशीन पर जगह बनाओ (मॉडल + torch के लिए ~8 GB चाहिए)
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h / | tail -1
           python3 -m pip install --upgrade pip
-          python3 -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install torch --index-url https://download.pytorch.org/whl/cpu
           python3 -m pip install -r pipeline/requirements-parler.txt
 
       - name: Remotion का Chrome
@@ -99,6 +110,7 @@ jobs:
         env:
           RENDER_CONCURRENCY: 4
           VOICE: ${{ github.event.inputs.voice || vars.VOICE_ENGINE || 'edge' }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           WM: ${{ github.event.inputs.watermark }}
         run: |
           : > notes.md
@@ -108,7 +120,13 @@ jobs:
             [ -f "$f" ] || continue
             echo "::group::$f"
             if [ "$VOICE" = "parler" ]; then
-              node pipeline/make-video.mjs "$f" "${WMARGS[@]}" --voice parler && echo "- ✅ $f (लोकल कथावाचक आवाज़)" >> notes.md || { node pipeline/make-video.mjs "$f" "${WMARGS[@]}" && echo "- ⚠️ $f (Parler नहीं चला, Edge आवाज़ से बना)" >> notes.md || echo "- ❌ $f" >> notes.md; }
+              if node pipeline/make-video.mjs "$f" "${WMARGS[@]}" --voice parler 2>&1 | tee parler.log; [ ${PIPESTATUS[0]} -eq 0 ]; then
+                echo "- ✅ $f (लोकल कथावाचक आवाज़)" >> notes.md
+              else
+                PERR=$(grep -E "Error|error|NO_PARLER|nahi|नहीं" parler.log | tail -3 | tr '\n' ' ' | cut -c1-500)
+                echo "::warning::Parler नहीं चला: $PERR"
+                node pipeline/make-video.mjs "$f" "${WMARGS[@]}" && echo "- ⚠️ $f (Parler नहीं चला, Edge आवाज़ से बना) — कारण: $PERR" >> notes.md || echo "- ❌ $f" >> notes.md
+              fi
             elif [ "$VOICE" = "none" ]; then
               node pipeline/make-video.mjs "$f" "${WMARGS[@]}" --no-voice && echo "- ✅ $f (बिना आवाज़)" >> notes.md || echo "- ❌ $f" >> notes.md
             elif node pipeline/make-video.mjs "$f" "${WMARGS[@]}" 2>&1 | tee run.log; [ ${PIPESTATUS[0]} -eq 0 ]; then

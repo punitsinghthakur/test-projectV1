@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "दुकान या व्यापार में ये 5 गलतियाँ कभी मत करना"
+  },
+  "settings": {
+    "debugSafeZone": false,
+    "subtitles": true,
+    "keywords": [
+      "व्यापार",
+      "दुकान",
+      "बरकत",
+      "धन",
+      "लक्ष्मी"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "background": "dukan",
+      "particles": "golden_dust",
+      "text": [
+        "दुकान में ये",
+        "5 गलतियाँ",
+        "बरकत रोकती हैं!"
+      ],
+      "highlight": "5 गलतियाँ",
+      "narration": "मेहनत के बाद भी दुकान या व्यापार में बरकत नहीं हो रही? कहीं आप भी ये पाँच गलतियाँ तो नहीं कर रहे?",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "type": "mistake_card",
+      "background": "dukan",
+      "transition": "light_wipe",
+      "number": 1,
+      "title": "गल्ला कभी खाली रखना",
+      "detail": "गल्ले में हमेशा एक सिक्का रखें",
+      "icon": "tijori",
+      "verdict": "wrong",
+      "narration": "पहली गलती, दुकान के गल्ले या तिजोरी को पूरी तरह खाली करना। इसमें हमेशा एक सिक्का या चाँदी का टुकड़ा रखें।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "dukan",
+      "transition": "light_wipe",
+      "number": 2,
+      "title": "सुबह-शाम उधार देना",
+      "detail": "पहले ग्राहक को खाली हाथ न लौटाएँ",
+      "icon": "note",
+      "verdict": "wrong",
+      "narration": "दूसरी गलती, सुबह दुकान खुलते ही या सूर्यास्त के बाद किसी को उधार देना। इससे धन का प्रवाह रुक सकता है।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "bazaar",
+      "transition": "light_wipe",
+      "number": 3,
+      "title": "ग्राहक से क्रोध करना",
+      "detail": "मीठी वाणी ही असली पूँजी है",
+      "icon": "tarazu",
+      "verdict": "wrong",
+      "narration": "तीसरी गलती, दुकान पर आए ग्राहक से गुस्से में बात करना या बहस करना। इससे ग्राहक और लक्ष्मी दोनों दूर होते हैं।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "karyalay",
+      "transition": "light_wipe",
+      "number": 4,
+      "title": "बही खाते पर गंदगी",
+      "detail": "हिसाब-किताब की जगह साफ़ रखें",
+      "icon": "bahi_khata",
+      "verdict": "wrong",
+      "narration": "चौथी गलती, बही खाते या लैपटॉप के पास कूड़ा और जूठन रखना। यह स्थान भी पूजा घर जितना पवित्र होता है।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "dukan",
+      "transition": "light_wipe",
+      "number": 5,
+      "title": "बिना दीया जलाए काम",
+      "detail": "शाम को एक दीया ज़रूर जलाएँ",
+      "icon": "diya",
+      "verdict": "wrong",
+      "particles": "incense_smoke",
+      "narration": "पाँचवीं गलती, शाम के समय दुकान में दीया या अगरबत्ती न जलाना। इससे नकारात्मक ऊर्जा बढ़ती है।"
+    },
+    {
+      "type": "moral_takeaway",
+      "background": "puja_ghar",
+      "particles": "divine_rays",
+      "transition": "golden_flash",
+      "heading": "आज की सीख",
+      "lines": [
+        "ईमानदारी, स्वच्छता और मीठी वाणी से ही",
+        "व्यापार में सच्ची बरकत आती है।"
+      ],
+      "narration": "याद रखें, ईमानदारी, स्वच्छता और मीठी वाणी से ही व्यापार में सच्ची बरकत आती है।",
+      "sfx": [
+        {
+          "id": "temple_bell",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "type": "outro_cta",
+      "background": "temple",
+      "transition": "golden_flash",
+      "cta": "कमेंट में शुभ लाभ लिखें",
+      "character": {
+        "id": "vyapari",
+        "mood": "calm"
+      },
+      "narration": "कमेंट में शुभ लाभ लिखें और ऐसे ही नियमों के लिए सनातन सार को फ़ॉलो करें।"
+    }
+  ]
+}

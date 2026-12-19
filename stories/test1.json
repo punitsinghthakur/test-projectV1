@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "घर में ये 5 गलतियाँ कभी मत करना"
+  },
+  "settings": {
+    "debugSafeZone": false,
+    "subtitles": true,
+    "keywords": [
+      "लक्ष्मी",
+      "घर",
+      "गलतियाँ",
+      "झाड़ू",
+      "तुलसी"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "background": "ghar_dwar",
+      "particles": "golden_dust",
+      "text": [
+        "घर में ये",
+        "5 गलतियाँ",
+        "कभी मत करना!"
+      ],
+      "highlight": "5 गलतियाँ",
+      "narration": "क्या आप भी अनजाने में घर में ये पाँच गलतियाँ करते हैं? इनसे घर की सुख-शांति चली जाती है।",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "type": "mistake_card",
+      "background": "ghar_baithak",
+      "transition": "light_wipe",
+      "number": 1,
+      "title": "शाम को झाड़ू लगाना",
+      "detail": "सूर्यास्त के बाद घर की लक्ष्मी रूठ जाती हैं",
+      "icon": "jhadu",
+      "verdict": "wrong",
+      "narration": "पहली गलती, सूर्यास्त के बाद घर में झाड़ू लगाना। माना जाता है कि इससे माँ लक्ष्मी रूठकर चली जाती हैं।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "rasoi",
+      "transition": "light_wipe",
+      "number": 2,
+      "title": "रात को जूठे बर्तन छोड़ना",
+      "detail": "रसोई में गंदगी से नकारात्मक ऊर्जा बढ़ती है",
+      "icon": "toota_bartan",
+      "verdict": "wrong",
+      "narration": "दूसरी गलती, रात को रसोई में जूठे बर्तन छोड़ना। इससे घर में नकारात्मक ऊर्जा और दरिद्रता आती है।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "angan",
+      "transition": "light_wipe",
+      "number": 3,
+      "title": "तुलसी के पास अंधेरा",
+      "detail": "शाम को तुलसी के नीचे घी का दीया जलाएँ",
+      "icon": "tulsi",
+      "verdict": "wrong",
+      "particles": "incense_smoke",
+      "narration": "तीसरी गलती, शाम के समय तुलसी के पास अंधेरा रखना। तुलसी चौरे पर रोज़ एक दीया ज़रूर जलाना चाहिए।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "ghar_dwar",
+      "transition": "light_wipe",
+      "number": 4,
+      "title": "द्वार पर जूते-चप्पल",
+      "detail": "मुख्य द्वार हमेशा साफ़ और सुंदर रखें",
+      "icon": "juta",
+      "verdict": "wrong",
+      "narration": "चौथी गलती, मुख्य द्वार के ठीक सामने जूते-चप्पल फैलाकर रखना। इससे सकारात्मक ऊर्जा घर में नहीं आ पाती।"
+    },
+    {
+      "type": "mistake_card",
+      "background": "shayan_kaksh",
+      "transition": "light_wipe",
+      "number": 5,
+      "title": "घर में टपकता नल",
+      "detail": "टपकता पानी धन हानि का संकेत है",
+      "icon": "nal",
+      "verdict": "wrong",
+      "narration": "पाँचवीं गलती, घर में नल का लगातार टपकना। वास्तु के अनुसार पानी की बर्बादी, धन की हानि कराती है।"
+    },
+    {
+      "type": "moral_takeaway",
+      "background": "puja_ghar",
+      "particles": "divine_rays",
+      "transition": "golden_flash",
+      "heading": "आज की सीख",
+      "lines": [
+        "स्वच्छ और शांत घर में ही",
+        "माँ लक्ष्मी का वास होता है।"
+      ],
+      "narration": "इन छोटी-छोटी बातों का ध्यान रखें, क्योंकि स्वच्छ और शांत घर में ही माँ लक्ष्मी का वास होता है।",
+      "sfx": [
+        {
+          "id": "temple_bell",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "type": "outro_cta",
+      "background": "temple",
+      "transition": "golden_flash",
+      "cta": "कमेंट में जय माँ लक्ष्मी लिखें",
+      "character": {
+        "id": "grihini",
+        "mood": "calm"
+      },
+      "narration": "कमेंट में जय माँ लक्ष्मी लिखें और ऐसी ही जानकारी के लिए सनातन सार को फ़ॉलो करें।"
+    }
+  ]
+}

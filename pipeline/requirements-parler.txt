@@ -1,0 +1,8 @@
+# लोकल कथावाचक आवाज़ (Indic Parler-TTS) के लिए
+# pip install -r pipeline/requirements-parler.txt
+git+https://github.com/huggingface/parler-tts.git
+# torch का वर्ज़न तय है: नए torch (2.16) में torch.jit.script नहीं है, जो descript-audio-codec को चाहिए।
+# torchaudio का वर्ज़न torch से मेल खाना चाहिए।
+torch==2.11.0
+torchaudio==2.11.1
+soundfile
